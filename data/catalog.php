@@ -1,0 +1,251 @@
+<?php
+// Data katalog produk, paket promo, testimoni, dan FAQ (dummy realistis untuk Azim Kue Rumahan Depok)
+
+$CATEGORIES = [
+    'semua'      => 'Semua Menu',
+    'kue-kering' => 'Kue Kering & Toples',
+    'bolu-cake'  => 'Bolu & Cake Klasik',
+    'brownies'   => 'Brownies & Dessert',
+    'kue-basah'  => 'Kue Basah & Snack Box',
+];
+
+$PRODUCTS = [
+    [
+        'id'       => 'lapis-legit',
+        'name'     => 'Lapis Legit Spesial Mentega',
+        'category' => 'bolu-cake',
+        'cat_name' => 'Bolu & Cake Klasik',
+        'price'    => 265000,
+        'unit'     => 'Loyang 18x18 cm',
+        'badge'    => 'Signature Mewah',
+        'featured' => true,
+        'desc'     => 'Dipanggang lapis demi lapis dengan mentega premium, kuning telur segar, dan aroma spekuk lembut. Favorit untuk hantaran dan tamu spesial.',
+        'image'    => 'assets/img/products/lapis-legit.jpg',
+    ],
+    [
+        'id'       => 'fudgy-brownies',
+        'name'     => 'Fudgy Brownies Sekat Premium',
+        'category' => 'brownies',
+        'cat_name' => 'Brownies & Dessert',
+        'price'    => 95000,
+        'unit'     => 'Loyang 20x20 cm (25 potong)',
+        'badge'    => 'Best Seller',
+        'featured' => true,
+        'desc'     => 'Permukaan shiny crust renyah dengan bagian dalam cokelat pekat lembut. Sudah dipotong rapi 25 sekat dengan topping almond & keju.',
+        'image'    => 'assets/img/products/brownies.jpg',
+    ],
+    [
+        'id'       => 'kastengel-edam',
+        'name'     => 'Kastengel Keju Edam Renyah',
+        'category' => 'kue-kering',
+        'cat_name' => 'Kue Kering & Toples',
+        'price'    => 135000,
+        'unit'     => 'Toples 500 gram',
+        'badge'    => 'Favorit Ibu-Ibu',
+        'featured' => true,
+        'desc'     => 'Gurih keju edam & cheddar pilihan yang renyah dan lumer di mulut. Dikemas toples rapat higienis untuk suguhan tamu di rumah.',
+        'image'    => 'assets/img/products/kastengel.jpg',
+    ],
+    [
+        'id'       => 'bolu-marmer',
+        'name'     => 'Bolu Zebra & Marmer Jadul',
+        'category' => 'bolu-cake',
+        'cat_name' => 'Bolu & Cake Klasik',
+        'price'    => 110000,
+        'unit'     => 'Loyang Tulban 22 cm',
+        'badge'    => 'Best Seller',
+        'featured' => true,
+        'desc'     => 'Tekstur empuk, lembut, dan tidak seret dengan perpaduan wangi vanila mentega serta cokelat klasik untuk teman teh sore.',
+        'image'    => 'assets/img/products/bolu-zebra.jpg',
+    ],
+    [
+        'id'       => 'bolu-gulung-pandan',
+        'name'     => 'Bolu Gulung Pandan Keju',
+        'category' => 'bolu-cake',
+        'cat_name' => 'Bolu & Cake Klasik',
+        'price'    => 85000,
+        'unit'     => 'Roll Panjang 24 cm',
+        'badge'    => 'Fresh Harian',
+        'featured' => false,
+        'desc'     => 'Bolu gulung lembut berwarna hijau pandan alami dengan olesan buttercream ringan dan parutan keju melimpah.',
+        'image'    => 'assets/img/products/bolu-pandan.jpg',
+    ],
+    [
+        'id'       => 'kue-kering-butter',
+        'name'     => 'Sablé Butter Cookies Klasik',
+        'category' => 'kue-kering',
+        'cat_name' => 'Kue Kering & Toples',
+        'price'    => 120000,
+        'unit'     => 'Toples 500 gram',
+        'badge'    => 'Premium Butter',
+        'featured' => false,
+        'desc'     => 'Kukis mentega renyah beraroma susu hangat dengan manis pas, aman dan disukai anak-anak hingga kakek-nenek.',
+        'image'    => 'assets/img/products/butter-cookies.jpg',
+    ],
+    [
+        'id'       => 'cake-cokelat-victoria',
+        'name'     => 'Chiffon & Sponge Cake Keluarga',
+        'category' => 'brownies',
+        'cat_name' => 'Brownies & Dessert',
+        'price'    => 145000,
+        'unit'     => 'Diameter 20 cm',
+        'badge'    => 'Kue Ulang Tahun',
+        'featured' => false,
+        'desc'     => 'Pilihan kue ulang tahun rumahan rasa cokelat atau vanila krim lembut yang tidak terlalu manis dan elegan.',
+        'image'    => 'assets/img/products/cake-keluarga.jpg',
+    ],
+    [
+        'id'       => 'tampah-kue-basah',
+        'name'     => 'Tampah Kue Basah Tradisional',
+        'category' => 'kue-basah',
+        'cat_name' => 'Kue Basah & Snack Box',
+        'price'    => 165000,
+        'unit'     => 'Isi 40 pcs (4-5 macam)',
+        'badge'    => 'Favorit Arisan',
+        'featured' => false,
+        'desc'     => 'Campuran jajanan pasar higienis seperti klepon, kue lumpur, lemper, dan pastel rapi dalam tampah cantik siap saji.',
+        'image'    => 'assets/img/products/kue-basah-tampah.jpg',
+    ],
+    [
+        'id'       => 'snack-box-arisan',
+        'name'     => 'Snack Box Cantik Ibu-Ibu',
+        'category' => 'kue-basah',
+        'cat_name' => 'Kue Basah & Snack Box',
+        'price'    => 18500,
+        'unit'     => 'Per Box (Min. 15 box)',
+        'badge'    => 'Acara & Pengajian',
+        'featured' => false,
+        'desc'     => 'Berisi 3 kue pilihan (2 manis + 1 gurih), tisu, dan air mineral gelas dalam dus elegan. Praktis untuk pengajian & arisan.',
+        'image'    => 'assets/img/products/snack-box.jpg',
+    ],
+];
+
+$PROMOS = [
+    [
+        'tag'   => 'Promo Early Bird',
+        'title' => 'Diskon 10% Pesan H-5',
+        'desc'  => 'Pesan minimal 5 hari sebelum acara untuk kategori Paket Snack Box & Hampers dan dapatkan potongan langsung 10%.',
+    ],
+    [
+        'tag'   => 'Gratis Ongkir Depok',
+        'title' => 'Free Ongkir Area Beji & Margonda',
+        'desc'  => 'Belanja minimal Rp 250.000 gratis biaya pengantaran kurir dapur untuk wilayah Beji, Kukusan, dan Margonda.',
+    ],
+    [
+        'tag'   => 'Bonus Arisan',
+        'title' => 'Pesan 25 Box Gratis 2 Box',
+        'desc'  => 'Khusus acara arisan RT, pengajian ibu-ibu, atau kumpul keluarga besar di seluruh Kota Depok.',
+    ],
+];
+
+$PACKAGES = [
+    [
+        'name'         => 'Paket Arisan Manis (20 Snack Box)',
+        'subtitle'     => 'Paling Laris Untuk Arisan RT',
+        'badge'        => 'Gratis 1 Box',
+        'featured'     => true,
+        'normal_price' => 395000,
+        'promo_price'  => 350000,
+        'desc'         => 'Solusi praktis suguhan arisan yang rapi, enak, dan langsung siap dibagikan ke tamu.',
+        'items'        => [
+            '20 Snack Box Isi 3 Kue Pilihan (2 kue basah/bolu + 1 gurih)',
+            'Bonus gratis 1 Snack Box tambahan (total 21 box)',
+            'Sudah termasuk air mineral & tisu higienis di tiap box',
+            'Bisa request stiker ucapan acara arisan/syukuran',
+        ],
+        'image'        => 'assets/img/products/kue-basah-tampah.jpg',
+    ],
+    [
+        'name'         => 'Paket Pengajian Berkah (35 Snack Box)',
+        'subtitle'     => 'Hemat & Free Ongkir Area Depok',
+        'badge'        => 'Hemat Rp 95.000',
+        'featured'     => false,
+        'normal_price' => 680000,
+        'promo_price'  => 585000,
+        'desc'         => 'Paket lengkap untuk pengajian rutin, tahlilan, atau selamatan rumah di area Depok.',
+        'items'        => [
+            '35 Snack Box Isi 3 Kue Premium + Air Mineral',
+            'Bebas pilih kombinasi kue tradisional & bolu potong',
+            'Gratis ongkir pengantaran area Kota Depok',
+            'Dikemas dus tebal bernuansa elegan dan rapi',
+        ],
+        'image'        => 'assets/img/products/pengajian-box.jpg',
+    ],
+    [
+        'name'         => 'Hampers Silaturahmi Mewah (3 Toples)',
+        'subtitle'     => 'Kado Keluarga, Besan & Hari Raya',
+        'badge'        => 'Edisi Terbatas',
+        'featured'     => true,
+        'normal_price' => 410000,
+        'promo_price'  => 365000,
+        'desc'         => 'Hampers kue kering premium dalam box eksklusif berpita satin emas dan kartu ucapan pribadi.',
+        'items'        => [
+            '1 Toples Kastengel Keju Edam (500g)',
+            '1 Toples Sablé Butter Cookies Klasik (500g)',
+            '1 Roll Bolu Gulung Pandan Keju atau Brownies Sekat',
+            'Box eksklusif, pita satin emas & kartu ucapan nama pengirim',
+        ],
+        'image'        => 'assets/img/products/hampers-toples.jpg',
+    ],
+    [
+        'name'         => 'Paket Hantaran Keluarga Spesial',
+        'subtitle'     => 'Untuk Lamaran, Kunjungan Orang Tua & Syukuran',
+        'badge'        => 'Signature Hantaran',
+        'featured'     => false,
+        'normal_price' => 540000,
+        'promo_price'  => 485000,
+        'desc'         => 'Perpaduan kue klasik berkelas yang pantas dibawa saat silaturahmi penting bersama keluarga.',
+        'items'        => [
+            '1 Loyang Lapis Legit Spesial Mentega (18x18 cm)',
+            '1 Loyang Bolu Zebra & Marmer Jadul (22 cm)',
+            '1 Box Fudgy Brownies Sekat Premium (25 potong)',
+            'Pita dekorasi mewah & tas kain serbaguna',
+        ],
+        'image'        => 'assets/img/products/hantaran-spesial.jpg',
+    ],
+];
+
+$TESTIMONIALS = [
+    [
+        'name'   => 'Ibu Ratna Wijaya',
+        'area'   => 'Margonda, Depok',
+        'quote'  => 'Kemarin pesan 30 snack box untuk arisan komplek, semua ibu-ibu muji kuenya lembut dan nggak terlalu manis. Datangnya juga tepat waktu pagi-pagi.',
+    ],
+    [
+        'name'   => 'Ibu Sari Handayani',
+        'area'   => 'Beji, Depok',
+        'quote'  => 'Lapis legit dan bolu marmernya harum mentega asli, persis rasa kue rumahan buatan ibu dulu. Jadi langganan kalau ada tamu keluarga dari luar kota.',
+    ],
+    [
+        'name'   => 'Ibu Dewi Lestari',
+        'area'   => 'Cinere, Depok',
+        'quote'  => 'Pesan lewat WhatsApp sangat ramah dan dibantu pilihkan isian paket sesuai budget. Brownies sekatnya langsung habis dalam sekali kumpul keluarga!',
+    ],
+];
+
+$FAQS = [
+    [
+        'q' => 'Apakah semua kue di Azim Kue Rumahan dijamin halal dan tanpa pengawet?',
+        'a' => 'Ya, Bunda. Seluruh bahan yang kami gunakan 100% halal, segar, dan tanpa bahan pengawet maupun pemanis buatan, sehingga aman dinikmati anak-anak dan orang tua.',
+    ],
+    [
+        'q' => 'Minimal berapa hari sebelum acara saya harus memesan?',
+        'a' => 'Untuk kue satuan seperti bolu dan brownies minimal H-1. Untuk pesanan snack box, tampah kue basah, atau paket arisan minimal H-2 sampai H-3 agar dapur bisa menyiapkan bahan paling segar.',
+    ],
+    [
+        'q' => 'Apakah ada kue yang siap kirim hari ini tanpa PO?',
+        'a' => 'Setiap hari kami biasanya memanggang beberapa loyang ekstra untuk menu favorit seperti Bolu Marmer dan Brownies Sekat. Silakan langsung chat WhatsApp kami di 0858-8468-7803 untuk cek stok hari ini.',
+    ],
+    [
+        'q' => 'Bisa request tingkat kemanisan dikurangi (less sugar)?',
+        'a' => 'Bisa sekali, Bunda! Kami terbiasa menyesuaikan resep less sugar khusus untuk orang tua atau ibu-ibu yang tidak terlalu suka kue manis, terutama pada bolu dan kue kering.',
+    ],
+    [
+        'q' => 'Bagaimana cara pengiriman dan berapa ongkirnya di area Depok?',
+        'a' => 'Pengiriman dilakukan menggunakan kurir instan terpercaya dari dapur kami di Beji, Depok. Ongkir menyesuaikan jarak, dan tersedia gratis ongkir untuk area Beji/Margonda dengan minimal belanja Rp 250.000.',
+    ],
+    [
+        'q' => 'Apakah bisa ambil pesanan langsung ke dapur?',
+        'a' => 'Bisa, Bunda. Setelah jam pengambilan disepakati via WhatsApp, pesanan bisa diambil langsung di Jl. Nusantara Raya No. 48, Beji, Kota Depok.',
+    ],
+];
